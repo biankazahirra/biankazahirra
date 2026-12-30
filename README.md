@@ -12,23 +12,24 @@ I have a background in management-system administration and operational reportin
 
 ## Featured project
 
-### ITMS One — Community Edition
+### OpsLedger — Administrative Workflow Automation
 
-A browser-based demonstration of a document-management workflow, with fictional sample records.
+A full-stack personal project built to reduce repetitive document preparation and organize related records. The public edition uses fictional data and neutral document templates.
 
-- Structured record creation, editing, validation, and status tracking
-- Search, filtering, browser-local persistence, and printable summaries
-- Automated tests for core record-management logic
+- Purchase requisitions, budgets, contracts, and work acceptance reports
+- Reusable contract data, calculations, document revisions, and PDF/DOCX generation
+- Payment tracking, activity history, and master data
+- In my own workflow, prepared 22 work acceptance reports in roughly 40 minutes
 
-**Stack:** HTML, CSS, JavaScript, localStorage, and GitHub Pages
+**Stack:** PHP, Laravel, Blade, Tailwind CSS, JavaScript, SQLite/MySQL, Pest
 
-[View repository](https://github.com/biankazahirra/itms-one-community) · [Try the live demo](https://biankazahirra.github.io/itms-one-community/)
+[View the project and installation guide](https://github.com/biankazahirra/opsledger)
 
 ## Tools & learning
 
 | Area | Tools and topics |
 | --- | --- |
-| Web | HTML, CSS, JavaScript; exploring PHP and Laravel |
+| Web | HTML, CSS, JavaScript; learning PHP and Laravel through practical projects |
 | Data | Microsoft Access, SQL, relational database concepts |
 | Workflow | Requirements, process mapping, documentation |
 | Development | Git, GitHub, functional testing |
