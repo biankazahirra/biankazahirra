@@ -10,7 +10,16 @@ I have a background in management-system administration and operational reportin
 - Workflow analysis, process digitalization, and document automation
 - Structured data, database fundamentals, and technical documentation
 
-## Featured project
+## Featured projects
+
+### [Glyvia — Android glucose journal](https://github.com/biankazahirra/glyvia)
+
+I built Glyvia to keep glucose readings, insulin records and notes together. A reading can be entered by hand or imported from a compatible Bluetooth meter. What happens if the meter sends the same reading twice? Glyvia checks for duplicates before adding it to the journal.
+
+The journal works locally. Sync and sharing are optional. Unit tests cover meter parsing, duplicate detection, chart data and report exports.
+
+**Stack:** Kotlin, Jetpack Compose, Room, Bluetooth Low Energy, Supabase, Firebase
+
 
 ### OpsLedger — Administrative Workflow Automation
 
